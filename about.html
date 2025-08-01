@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us - Make My Tour</title>
+
+  <style>
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+
+    h1, h2 {
+      text-align: center;
+      color: #004466;
+    }
+
+    p {
+      line-height: 1.6;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 10px;
+    }
+
+    main {
+      padding: 20px;
+    }
+
+   
+    .navbar {
+      background-color: #004466;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 15px;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .nav-links a:hover {
+      text-decoration: underline;
+    }
+
+    .search-section {
+      display: flex;
+      gap: 5px;
+      margin-top: 10px;
+    }
+
+    .search-section input {
+      padding: 5px;
+      font-size: 14px;
+    }
+
+    .search-section button {
+      padding: 5px 10px;
+      background-color: white;
+      color: #004466;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .search-section button:hover {
+      background-color: #cceeff;
+    }
+
+
+    .team {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+      margin-top: 30px;
+    }
+
+    .member {
+      background-color: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      text-align: center;
+      width: 200px;
+    }
+
+    .member img {
+      width: 100%;
+      height: auto;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .member h3 {
+      margin-top: 10px;
+      margin-bottom: 5px;
+      color: #004466;
+    }
+
+    .member p {
+      margin: 0;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="navbar">
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+
+    <div class="search-section">
+      <input type="text" id="searchBox" placeholder="Search destinations...">
+      <button onclick="search()">Search</button>
+      <button onclick="clearResults()">Clear</button>
+    </div>
+  </nav>
+
+  <main>
+    <h1>About Make My Tour</h1>
+    <p>Make My Tour is dedicated to helping you find your next favorite destination. From peaceful beaches to historic temples, we bring the world to your screen.</p>
+
+    <h2>Meet the Team</h2>
+    <div class="team">
+      <div class="member">
+        <img src="images/member1.jpg" alt="Lily Smith">
+        <h3>Lily Smith</h3>
+        <p>Founder & Travel Expert</p>
+      </div>
+      <div class="member">
+        <img src="images/member2.jpg" alt="John Smith">
+        <h3>John Smith</h3>
+        <p>Developer & Designer</p>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

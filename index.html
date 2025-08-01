@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Make My Tour</title>
+
+  <style>
+    /* === General Styles === */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+
+    h1, h2 {
+      text-align: center;
+      color: #004466;
+    }
+
+    p {
+      text-align: center;
+      line-height: 1.6;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 10px;
+    }
+
+    /* === Navbar === */
+    .navbar {
+      background-color: #004466;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 15px;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .nav-links a:hover {
+      text-decoration: underline;
+    }
+
+    .search-section {
+      display: flex;
+      gap: 5px;
+      margin-top: 10px;
+    }
+
+    .search-section input {
+      padding: 5px;
+      font-size: 14px;
+    }
+
+    .search-section button {
+      padding: 5px 10px;
+      background-color: white;
+      color: #004466;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .search-section button:hover {
+      background-color: #cceeff;
+    }
+
+    /* === Hero Section === */
+    .hero {
+      background-size: cover;
+      background-position: center;
+      padding: 80px 20px;
+      text-align: center;
+      color: white;
+      background-color: #222;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 20px;
+      color: #eee;
+    }
+
+    .hero button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      background-color: #ffcc00;
+      border: none;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .hero .social {
+      margin-top: 20px;
+    }
+
+    .hero .social a {
+      color: #fff;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+
+    .hero .social a:hover {
+      text-decoration: underline;
+    }
+
+    /* === Intro Section === */
+    #intro {
+      padding: 40px 20px;
+      background-color: #ffffff;
+      margin-top: 20px;
+    }
+
+    /* === Results Section === */
+    #results {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .card {
+      background-color: white;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      width: 220px;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0 0 8px rgba(0,0,0,0.1);
+    }
+
+    .card img {
+      width: 100%;
+      height: auto;
+      border-radius: 5px;
+      object-fit: cover;
+    }
+
+    .card h3 {
+      margin-top: 10px;
+      color: #004466;
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="navbar">
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+
+    <div class="search-section">
+      <input type="text" id="searchBox" placeholder="Search destinations...">
+      <button onclick="search()">Search</button>
+      <button onclick="clearResults()">Clear</button>
+    </div>
+  </nav>
+
+  <header style="background-image: url('images/hero.jpg');" class="hero">
+    <h1>Discover the World</h1>
+    <p>Find beaches, temples, and countries to explore</p>
+    <button>Book Now</button>
+    <div class="social">
+      <a href="#">Facebook</a>
+      <a href="#">Instagram</a>
+      <a href="#">Twitter</a>
+    </div>
+  </header>
+
+  <section id="intro">
+    <h2>Welcome to Make My Tour</h2>
+    <p>We provide recommendations for your next adventure. Explore cultural wonders, exotic beaches, and more.</p>
+  </section>
+
+  <div id="results"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
